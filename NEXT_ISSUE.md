@@ -39,7 +39,7 @@ Expected behavior:
 Operating System:
 Node.js Version:
 npm Version:
-Next.js Version: 16.1.6
+Next.js Version: canary (replace with `next info` output when filing)
 React Version: 19.x
 ```
 
@@ -60,5 +60,7 @@ React Version: 19.x
 - `getSharedLayoutData()` is wrapped with `react` `cache()`.
 - This shows that the repeated shared fetch is not a duplicate call within a
   single render pass; it happens across client navigations.
+- The repro is intended to be tested against `next@canary`, per the official
+  bug report template guidance.
 - If this is considered expected behavior, this report can be treated as an
   optimization or documentation request rather than a correctness bug.

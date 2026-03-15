@@ -1,5 +1,5 @@
 {
-  "name": "nextjs-layout-fetch-demo",
+  "name": "nextjs-generate-metadata-shared-fetch-repro",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -7,7 +7,7 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "latest",
+    "next": "^16.2.0-canary.99",
     "react": "latest",
     "react-dom": "latest"
   }

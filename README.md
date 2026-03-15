@@ -7,7 +7,7 @@ sibling routes.
 
 ## Environment
 
-- Next.js 16.1.6
+- Next.js canary
 - React 19
 - App Router
 
@@ -62,3 +62,5 @@ Open `http://localhost:3000/alpha`.
 - `getSharedLayoutData()` is wrapped with `react` `cache()`, so the duplicate
   calls observed here happen across navigations, not within a single render
   pass.
+- This repro should be tested against the current `next@canary`, matching the
+  Next.js bug template guidance.
