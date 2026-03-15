@@ -1,6 +1,6 @@
 ## Link to the code that reproduces this issue
 
-REPLACE_WITH_GITHUB_REPO_URL
+https://github.com/Innei/nextjs-generate-metadata-shared-fetch-repro
 
 ## To Reproduce
 
@@ -37,22 +37,35 @@ Expected behavior:
 
 ```bash
 Operating System:
-Node.js Version:
-npm Version:
-Next.js Version: canary (replace with `next info` output when filing)
-React Version: 19.x
+  Platform: darwin
+  Arch: arm64
+  Version: Darwin Kernel Version 24.6.0: Wed Nov  5 21:33:59 PST 2025; root:xnu-11417.140.69.705.2~1/RELEASE_ARM64_T8112
+  Available memory (MB): 24576
+  Available CPU cores: 8
+Binaries:
+  Node: 22.21.0
+  npm: 11.6.2
+  Yarn: N/A
+  pnpm: 10.26.2
+Relevant Packages:
+  next: 16.2.0-canary.99
+  eslint-config-next: N/A
+  react: 19.2.4
+  react-dom: 19.2.4
+  typescript: N/A
+Next.js Config:
+  output: N/A
 ```
 
 ## Which area(s) are affected?
 
-- App Router
+- Linking and Navigating
 - Metadata
-- Routing
 
 ## Which stage(s) are affected?
 
-- next dev
-- next start
+- next dev (local)
+- next start (local)
 
 ## Additional context
 
@@ -62,5 +75,9 @@ React Version: 19.x
   single render pass; it happens across client navigations.
 - The repro is intended to be tested against `next@canary`, per the official
   bug report template guidance.
+- I searched the current issue list and did not find an exact duplicate for
+  "root `generateMetadata()` reruns a preserved shared fetch on sibling route
+  navigation"; the closest related item I saw was #62162, which is about
+  clarifying `React.cache()` usage in `generateMetadata()`.
 - If this is considered expected behavior, this report can be treated as an
   optimization or documentation request rather than a correctness bug.
